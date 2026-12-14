@@ -36,6 +36,17 @@
   members:
   - bríathar bríghe
   partOfSpeech: n
+80399572-n:
+  definition:
+  - Old Testament — the collection of books comprising the sacred scripture of the
+    Hebrews and recording their history as the chosen people; the first half of the
+    Christian Bible
+  hypernym:
+  - 80644807-n
+  ili: i70372
+  members:
+  - fetarlicce
+  partOfSpeech: n
 80566016-n:
   definition:
   - Latin — any dialect of the language of ancient Rome
@@ -59,6 +70,8 @@
   definition:
   - compound word, compound — a word (as anthropology, kilocycle, builder) consisting
     of any of various combinations of words, combining forms, or affixes.
+  hypernym:
+  - 81092558-n
   members:
   - comṡuidigud
   partOfSpeech: n
@@ -121,6 +134,7 @@
   ili: i71416
   members:
   - testimin
+  - forgell
   partOfSpeech: n
 81424377-n:
   definition:
@@ -231,6 +245,15 @@
   ili: i70380
   members:
   - nuiednisse
+  partOfSpeech: n
+82353442-n:
+  definition:
+  - epistle — a specially long, formal letter
+  hypernym:
+  - 88732758-n
+  ili: i71300
+  members:
+  - epistil
   partOfSpeech: n
 82397685-n:
   definition:
@@ -536,6 +559,8 @@
   definition:
   - dieresis, diaeresis — a diacritical mark (two dots) placed over a vowel to indicate
     that it does not form a diphthong with an adjacent vowel
+  hypernym:
+  - 84651096-n
   members:
   - indlach
   partOfSpeech: n
@@ -698,7 +723,6 @@
     a constituent of a sentence and are considered as a single unit
   hypernym:
   - 80644807-n
-  - 82235376-n
   - 83062723-n
   ili: i69660
   members:
@@ -737,7 +761,6 @@
   - suffix, postfix — an affix that is added at the end of the word
   hypernym:
   - 89635677-n
-  - 86651989-n
   ili: i69634
   members:
   - fortórmach
@@ -780,6 +803,16 @@
   ili: i69646
   members:
   - tuisel
+  partOfSpeech: n
+87446207-n:
+  definition:
+  - sign, mark — a perceptible indication of something not immediately apparent (as
+    a visible clue that something has happened)
+  hypernym:
+  - 80644807-n
+  ili: i71406
+  members:
+  - airde
   partOfSpeech: n
 87450274-n:
   definition:
@@ -838,12 +871,12 @@
   ili: i74608
   members:
   - senchas
+  - scél
   partOfSpeech: n
 87796683-n:
   definition:
   - verse, verse line — a line of metrical text
   hypernym:
-  - 80644807-n
   - 83989319-n
   ili: i70038
   members:
@@ -1096,6 +1129,7 @@
   ili: i74460
   members:
   - imchomarc
+  - ceist
   partOfSpeech: n
 89860995-n:
   definition:

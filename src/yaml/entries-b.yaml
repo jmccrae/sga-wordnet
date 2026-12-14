@@ -33,6 +33,11 @@ barr:
     sense:
     - id: 'barr%1:06:00::'
       synset: 83143235-n
+bathis:
+  n:
+    sense:
+    - id: 'bathis%1:04:00::'
+      synset: 80694734-n
 becc:
   a:
     form:
@@ -48,16 +53,8 @@ becc:
       synset: 88923681-a
     - id: 'becc%3:00:03::'
       synset: 84438837-a
-  s:
-    form:
-    - bec
-    - biuc
-    - biucc
-    - laigeniu
-    - laigiu
-    sense:
-    - id: becc%5:00:00:???:00
-      synset: 81765892-s
+    - id: 'becc%3:00:00::'
+      synset: 81765892-a
 beirid:
   v:
     form:
@@ -83,6 +80,8 @@ ben:
     sense:
     - id: 'ben%1:18:00::'
       synset: 86537094-n
+    - id: 'ben%1:18:01::'
+      synset: 84255855-n
 ben día:
   n:
     sense:
@@ -179,12 +178,12 @@ bríathar fedma:
     - id: 'bríathar_fedma%1:10:00::'
       synset: 88881491-n
 buide:
-  s:
+  a:
     form:
     - buidi
     sense:
-    - id: buide%5:00:00:???:00
-      synset: 86869743-s
+    - id: 'buide%3:00:00::'
+      synset: 86869743-a
 buith:
   n:
     form:

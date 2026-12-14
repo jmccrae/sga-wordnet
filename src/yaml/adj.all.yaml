@@ -7,21 +7,28 @@
   members:
   - cosmail
   partOfSpeech: a
-80101918-s:
+80101918-a:
   definition:
   - beginning, first — serving to begin
   ili: i5527
   members:
   - cétnae
-  partOfSpeech: s
-80163161-s:
+  partOfSpeech: a
+80163161-a:
   definition:
   - great — relatively large in size or number or extent; larger than others of its
     kind
   ili: i7550
   members:
   - már
-  partOfSpeech: s
+  partOfSpeech: a
+80500800-a:
+  definition:
+  - bonny, bonnie, comely, fair, sightly — very pleasing to the eye
+  ili: i1198
+  members:
+  - caín
+  partOfSpeech: a
 80698935-a:
   definition:
   - prudent — careful and sensible; marked by sound judgment
@@ -29,13 +36,13 @@
   members:
   - trebar
   partOfSpeech: a
-80733311-s:
+80733311-a:
   definition:
   - erroneous — containing or characterized by error
   ili: i3518
   members:
   - comroircnech
-  partOfSpeech: s
+  partOfSpeech: a
 80780867-a:
   definition:
   - incorporeal, immaterial — without material form or substance
@@ -93,37 +100,44 @@
   partOfSpeech: s
   similar:
   - 88034512-a
-81284145-s:
+81284145-a:
   definition:
   - animal, carnal, fleshly, sensual — marked by the appetites and passions of the
     body
   ili: i9760
   members:
   - colnide
-  partOfSpeech: s
-81762366-s:
+  partOfSpeech: a
+81762366-a:
   definition:
   - akin, kindred — similar in quality or character
   ili: i11352
   members:
   - coibnestae
-  partOfSpeech: s
-81765892-s:
+  partOfSpeech: a
+81765892-a:
   definition:
   - small, small-scale, pocket-size, pocket-sized, minor, modest — relatively moderate,
     limited, or small
   ili: i7722
   members:
   - becc
-  partOfSpeech: s
-81827676-s:
+  partOfSpeech: a
+81827676-a:
   definition:
   - 3rd, tertiary, third — coming next after the second and just before the fourth
     in position
   ili: i12142
   members:
   - teirt
-  partOfSpeech: s
+  partOfSpeech: a
+81942089-a:
+  definition:
+  - beneficial, good — promoting or enhancing well-being
+  ili: i340
+  members:
+  - dag
+  partOfSpeech: a
 81946301-a:
   definition:
   - slow — not moving quickly; taking a comparatively long time
@@ -147,14 +161,14 @@
   members:
   - trén
   partOfSpeech: a
-82293685-s:
+82293685-a:
   definition:
   - second, 2d, 2nd — coming next after the first in position in space or time or
     degree or magnitude
   ili: i12141
   members:
   - tánaise
-  partOfSpeech: s
+  partOfSpeech: a
 82674462-a:
   attribute:
   - 84077027-n
@@ -180,13 +194,13 @@
   partOfSpeech: a
   similar:
   - 89427292-s
-82720354-s:
+82720354-a:
   definition:
   - certain — definite but not specified or identified
   ili: i3898
   members:
   - derb
-  partOfSpeech: s
+  partOfSpeech: a
 82876015-a:
   definition:
   - patient — enduring trying circumstances with even temper or characterized by such
@@ -195,13 +209,13 @@
   members:
   - ainmnetach
   partOfSpeech: a
-83007569-s:
+83007569-a:
   definition:
   - derivative — resulting from or employing derivation
   ili: i3887
   members:
   - díṡruthigthe
-  partOfSpeech: s
+  partOfSpeech: a
 83037356-a:
   attribute:
   - 85496712-n
@@ -218,22 +232,22 @@
   members:
   - dílmain
   partOfSpeech: a
-83199480-s:
+83199480-a:
   definition:
   - common, mutual — common to or shared by two or more parties
   ili: i11817
   members:
   - coitchenn
-  partOfSpeech: s
-83310555-s:
+  partOfSpeech: a
+83310555-a:
   definition:
   - apparent, evident, manifest, palpable, patent, plain, unmistakable — clearly revealed
     to the mind or the senses or judgment
   ili: i8858
   members:
   - follus
-  partOfSpeech: s
-83509694-s:
+  partOfSpeech: a
+83509694-a:
   definition:
   - red, reddish, ruddy, blood-red, carmine, cerise, cherry, cherry-red, crimson,
     ruby, ruby-red, scarlet — of a color at the end of the color spectrum (next to
@@ -241,7 +255,7 @@
   ili: i2130
   members:
   - derg
-  partOfSpeech: s
+  partOfSpeech: a
 83570020-a:
   definition:
   - clear — readily apparent to the mind
@@ -292,13 +306,13 @@
   members:
   - becc
   partOfSpeech: a
-84550353-s:
+84550353-a:
   definition:
   - regular — conforming to a standard or pattern
   ili: i12712
   members:
   - ríagolda
-  partOfSpeech: s
+  partOfSpeech: a
 84770391-a:
   definition:
   - ugly — displeasing to the senses
@@ -330,13 +344,13 @@
   members:
   - inunn
   partOfSpeech: a
-85068063-s:
+85068063-a:
   definition:
   - particular, peculiar, special — unique or specific to a person or thing or category
   ili: i6071
   members:
   - sainredach
-  partOfSpeech: s
+  partOfSpeech: a
 85386698-a:
   definition:
   - certain — established beyond doubt or question; definitely known
@@ -344,13 +358,13 @@
   members:
   - derb
   partOfSpeech: a
-85451944-s:
+85451944-a:
   definition:
   - different — differing from all others; not ordinary
   ili: i2758
   members:
   - sain
-  partOfSpeech: s
+  partOfSpeech: a
 85457881-a:
   definition:
   - uncertain — not established beyond doubt; still undecided or unknown
@@ -358,7 +372,15 @@
   members:
   - inderb
   partOfSpeech: a
-86128746-s:
+86084408-a:
+  definition:
+  - eloquent, facile, fluent, silver, silver-tongued, smooth-spoken — expressing yourself
+    readily, clearly, effectively
+  ili: i815
+  members:
+  - sulbair
+  partOfSpeech: a
+86128746-a:
   definition:
   - ancient — belonging to times long past especially of the historical period before
     the fall of the Western Roman Empire
@@ -366,7 +388,7 @@
   members:
   - sen
   - arsaid
-  partOfSpeech: s
+  partOfSpeech: a
 86133132-a:
   definition:
   - individual, single — being or characteristic of a single thing or person
@@ -419,14 +441,14 @@
   members:
   - óg
   partOfSpeech: a
-86869743-s:
+86869743-a:
   definition:
   - yellow, yellowish, xanthous — of the color intermediate between green and orange
     in the color spectrum; of something resembling the color of an egg yolk
   ili: i2170
   members:
   - buide
-  partOfSpeech: s
+  partOfSpeech: a
 86984615-a:
   definition:
   - compound — composed of more than one part
@@ -474,13 +496,13 @@
   members:
   - medóndae
   partOfSpeech: a
-87527017-s:
+87527017-a:
   definition:
   - adequate, enough — sufficient for the purpose
   ili: i12938
   members:
   - loor
-  partOfSpeech: s
+  partOfSpeech: a
 87553185-a:
   also:
   - 84438837-a
@@ -491,13 +513,13 @@
   members:
   - becc
   partOfSpeech: a
-87563551-s:
+87563551-a:
   definition:
   - monthly — of or occurring or payable every month
   ili: i10790
   members:
   - místae
-  partOfSpeech: s
+  partOfSpeech: a
 87752792-a:
   definition:
   - religious — having or showing belief in and reverence for a deity
@@ -505,14 +527,14 @@
   members:
   - iressach
   partOfSpeech: a
-87831006-s:
+87831006-a:
   definition:
   - rude, primitive, crude — belonging to an early stage of technical development;
     characterized by simplicity and (often) crudeness
   ili: i4503
   members:
   - cétnaide
-  partOfSpeech: s
+  partOfSpeech: a
 88034512-a:
   definition:
   - many — a quantifier that can be used with count nouns and is often preceded by
@@ -542,6 +564,8 @@
   ili: i6163
   members:
   - maith
+  - dag
+  - caín
   partOfSpeech: a
 88080213-a:
   definition:
@@ -587,13 +611,21 @@
   members:
   - lán
   partOfSpeech: a
-88638420-s:
+88638420-a:
   definition:
   - usual, common — commonly encountered
   ili: i5312
   members:
   - coitchenn
-  partOfSpeech: s
+  partOfSpeech: a
+88677086-a:
+  definition:
+  - difficult, hard — not easy; requiring great physical or mental effort to accomplish
+    or comprehend or endure
+  ili: i4128
+  members:
+  - ansae
+  partOfSpeech: a
 88691194-a:
   definition:
   - indefinite — vague or not clearly defined or stated
@@ -601,13 +633,13 @@
   members:
   - écintech
   partOfSpeech: a
-88697422-s:
+88697422-a:
   definition:
   - proper — having all the qualities typical of the thing specified
   ili: i10617
   members:
   - díles
-  partOfSpeech: s
+  partOfSpeech: a
 88733271-a:
   also:
   - 88070441-a
@@ -681,22 +713,30 @@
   members:
   - airlam
   partOfSpeech: a
-89677527-s:
+89677527-a:
   definition:
   - primitive, archaic — little evolved from or characteristic of an earlier ancestral
     type
   ili: i4501
   members:
   - cétnaide
-  partOfSpeech: s
-89820800-s:
+  partOfSpeech: a
+89820800-a:
   definition:
   - absurd, cockeyed, derisory, idiotic, laughable, ludicrous, nonsensical, preposterous,
     ridiculous — so unreasonable as to invite derision
   ili: i14268
   members:
   - cuitbedach
-  partOfSpeech: s
+  partOfSpeech: a
+89973198-a:
+  definition:
+  - false, untrue — (used especially of persons) not dependable in devotion or affection;
+    unfaithful
+  ili: i3249
+  members:
+  - sáib
+  partOfSpeech: a
 89980474-a:
   attribute:
   - 88317509-n

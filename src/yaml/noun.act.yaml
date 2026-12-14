@@ -27,6 +27,34 @@
   members:
   - airitiu
   partOfSpeech: n
+80573560-n:
+  definition:
+  - expulsion, projection, ejection, forcing out — the act of expelling or projecting
+    or ejecting
+  hypernym:
+  - 81266292-n
+  ili: i36019
+  members:
+  - indarpe
+  partOfSpeech: n
+80694734-n:
+  definition:
+  - baptism — a Christian sacrament signifying spiritual cleansing and rebirth
+  hypernym:
+  - 80293708-n
+  ili: i40838
+  members:
+  - bathis
+  partOfSpeech: n
+80758029-n:
+  definition:
+  - oblation, offering — the act of contributing to the funds of a church or charity
+  hypernym:
+  - 81266292-n
+  ili: i40858
+  members:
+  - idbart
+  partOfSpeech: n
 80776963-n:
   definition:
   - correction, rectification — the act of offering an improvement to replace a mistake;
@@ -65,6 +93,24 @@
   members:
   - dígal
   partOfSpeech: n
+82512177-n:
+  definition:
+  - persecution — the act of persecuting (especially on the basis of race or religion)
+  hypernym:
+  - 80293708-n
+  ili: i37614
+  members:
+  - ingreimm
+  partOfSpeech: n
+82664165-n:
+  definition:
+  - benevolence, benefaction — an act intending or showing kindness and good will
+  hypernym:
+  - 89795394-n
+  ili: i41814
+  members:
+  - caínchomrac
+  partOfSpeech: n
 82749052-n:
   definition:
   - kiss, buss, osculation — the act of caressing with the lips (or an instance thereof)
@@ -102,6 +148,15 @@
   members:
   - forbae
   partOfSpeech: n
+84386753-n:
+  definition:
+  - vice — a specific form of evildoing
+  hypernym:
+  - 80293708-n
+  ili: i39362
+  members:
+  - dualaig
+  partOfSpeech: n
 84433864-n:
   definition:
   - invention — the act of inventing
@@ -110,6 +165,16 @@
   ili: i40347
   members:
   - airec
+  partOfSpeech: n
+84777211-n:
+  definition:
+  - obedience, obeisance — the act of obeying; dutiful or submissive behavior with
+    respect to another person
+  hypernym:
+  - 89795394-n
+  ili: i41515
+  members:
+  - aurlatu
   partOfSpeech: n
 84910614-n:
   definition:
@@ -148,6 +213,25 @@
   members:
   - forcetal
   partOfSpeech: n
+85483281-n:
+  definition:
+  - destruction, devastation — the termination of something by causing so much damage
+    to it that it cannot be repaired or no longer exists
+  hypernym:
+  - 89795394-n
+  ili: i36544
+  members:
+  - coscrad
+  partOfSpeech: n
+86126618-n:
+  definition:
+  - seduction — enticing someone astray from right behavior
+  hypernym:
+  - 81266292-n
+  ili: i36254
+  members:
+  - aslach
+  partOfSpeech: n
 86228844-n:
   definition:
   - breathing, external respiration, respiration, ventilation — the bodily process
@@ -176,6 +260,16 @@
   ili: i41027
   members:
   - foditiu
+  partOfSpeech: n
+86936713-n:
+  definition:
+  - judgment, judgement, assessment — the act of judging or assessing a person or
+    situation or event
+  hypernym:
+  - 81266292-n
+  ili: i39989
+  members:
+  - mess
   partOfSpeech: n
 86939928-n:
   definition:
@@ -226,6 +320,16 @@
   ili: i37483
   members:
   - imdibe
+  partOfSpeech: n
+87649149-n:
+  definition:
+  - union, unification, uniting, conjugation, jointure — the act of making or becoming
+    a single unit
+  hypernym:
+  - 89795394-n
+  ili: i37412
+  members:
+  - ellach
   partOfSpeech: n
 88137976-n:
   definition:
@@ -344,4 +448,14 @@
   ili: i35610
   members:
   - gním
+  partOfSpeech: n
+89928979-n:
+  definition:
+  - penance, self-mortification, self-abasement — voluntary self-punishment in order
+    to atone for some wrongdoing
+  hypernym:
+  - 81687514-n
+  ili: i41507
+  members:
+  - aithirge
   partOfSpeech: n

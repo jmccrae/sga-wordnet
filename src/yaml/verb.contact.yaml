@@ -21,11 +21,21 @@
   definition:
   - wash, launder — cleanse with a cleaning agent, such as soap, and water
   hypernym:
-  - 82807350-v
+  - 87977833-v
   ili: i29407
   members:
   - dofonaig
   - folcaid
+  partOfSpeech: v
+87977833-v:
+  definition:
+  - clean, make clean — make clean by removing dirt, filth, or unwanted substances
+    from
+  hypernym:
+  - 82807350-v
+  ili: i29395
+  members:
+  - glanaid
   partOfSpeech: v
 88016007-v:
   definition:

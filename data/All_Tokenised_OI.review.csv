@@ -1,0 +1,89 @@
+Lemma,Sense Key,Definition,Frequency,Correct Translation?,Correct Definition?,Notes
+apstal,apostle%1:18:02::,an ardent early supporter of a cause or reform,5,1,1,Probably in the strict Christian sense in our corpus.
+idbart,oblation%1:04:01::,the act of contributing to the funds of a church or charity,4,1,1,"I dont' think ""oblation"" is ever used in our corups as a translation for this, only ""offering"", though this translation is not incorrect."
+aithirge,repentance%1:12:00::,remorse for your past conduct,4,1,1,"More commonly the act of doing penance, but ""regretting"" is a possible translation."
+sáib,false%5:00:00:inconstant:00,(used especially of persons) not dependable in devotion or affection; unfaithful,4,1,1,
+epistil,epistle%1:10:01::,"a specially long, formal letter",4,1,1,
+dag,beneficial%5:00:00:advantageous:00,promoting or enhancing well-being,3,1,1,"Usually just ""good"""
+fochricc,reward%1:04:01::,an act performed to strengthen approved behavior,3,1,0,"It means the actual physical reward itself, not the act of rewarding someone."
+esséirge,resurrection%1:04:00::,a revival from inactivity and disuse,3,1,0,"It means ""ressurection"" in the biblical sense. Coming back to life or being revived."
+bathis,baptism%1:04:00::,a Christian sacrament signifying spiritual cleansing and rebirth,3,1,1,
+flaith,region%1:09:00::,a knowledge domain that you are interested in or are communicating about,3,0,0,"It means ""rule"" or ""sovereignty"" with the extended meaning ""realm"" or ""kingdom"". ""Region"" is not specific enough, and the definition as a knowledge domain is wrong."
+carcar,prison%1:06:00::,a correctional institution where persons are confined while on trial or for punishment,3,1,0,Correctional institutions are a modern concept. Medieval imprisonment were just for confinement and punishment.
+anaid,stay%2:30:00::,stay the same; remain in a certain state,2,1,0,"I think it means ""stay"" in the sense ""to remain in place or position"", but this doesn't imply ""unchanged""."
+dogair,call%2:32:01::,get or try to get into communication (with someone) by telephone,2,1,0,"Obviously not by telephone. By shouting. It can also mean ""call"" in the sence, to ""call on"" someone, to ""summon"" them, or to address them by name."
+adnoí,give%2:32:03::,"give entirely to a specific person, activity, or cause",2,0,0,"It means ""give"" only in the specific senses, to ""commit"", or ""entrust"" something to someone. Very limited. I don't think the translation is specific enough."
+dualaig,vice%1:04:00::,a specific form of evildoing,2,1,1,"Usually more of a character flaw, but this definition isn't necessarily wrong, even if the original English Wordnet was apparently very morally judgemental."
+altóir,altar%1:06:00::,a raised structure on which gifts or sacrifices to a god are made,2,1,1,
+ceist,doubt%1:07:00::,uncertainty about the truth or factuality or existence of something,2,0,0,"It means a ""question"" or ""enquiry"""
+caín,beneficial%5:00:00:advantageous:00,promoting or enhancing well-being,2,0,0,"It means ""fair"", ""beautiful"", ""fine"", ""good"" or ""positive"""
+doindnaig,confer%2:40:00::,present,2,1,1,"The definition seems unnecessarily constrained here. It means ""gives"", ""bestows"", ""grants"", ""hands over"", ""brings"", ""conveys"". ""Confers"" suggests the handing over of something like a title. The Definition seems more a synonym than an actual defitition. Not very useful."
+coscrad,destruction%1:04:00::,the termination of something by causing so much damage to it that it cannot be repaired or no longer exists,2,1,1,
+etardibe,destruction%1:04:00::,the termination of something by causing so much damage to it that it cannot be repaired or no longer exists,2,1,0,"I think the definition here may be too similar to that of ""conscarad"" which does mean destruction by physical damage. This, I think, means distruction in the sense that a building may be destroyed by age and neglect, but not deliberate damage. A better translation than ""destruction"" might be ""ruin"", as it is used to gloss Latin ""interitu"", but TPH translated ""destruction"" where it occurs."
+slabrad,chain%1:06:00::,a series of (usually metal) rings or links fitted into one another to make a flexible ligament,2,1,1,
+mess,judgment%1:04:02::,the act of judging or assessing a person or situation or event,2,1,1,
+indarpe,expulsion%1:04:00::,the act of expelling or projecting or ejecting,2,1,1,
+aurlatu,obedience%1:04:02::,behavior intended to please your parents,2,1,0,I think the definition referring to parents is needless. It probably means to the law or to God in the context of this corpus.
+is ansae,easy%5:00:00:abundant:00,"obtained with little effort or sacrifice, often obtained illegally",2,0,0,"I don't know why this entry includes the positive form of the copula. In any case, it's wrong ""ansae"" means the exact opposite, i.e. ""difficult"". It is very frequently used in the expression ""ní hansae"" i.e. ""it is not difficult"", but this would require the negative form of the copula."
+ansae,difficult%3:00:00::,not easy; requiring great physical or mental effort to accomplish or comprehend or endure,2,1,1,
+talam,ground%1:06:02::,"a connection between an electrical device and a large conducting body, such as the earth (which is taken to be at zero voltage)",2,1,0,"Obviously, there was no such understanding of electricity in Medieval Ireland."
+glanaid,cleanse%2:29:00::,"clean one's body or parts thereof, as by washing",2,1,0,There is no reason the definition should refer specifically to the body. It ca mean to cleanse anything.
+rocluinethar,learn%2:31:01::,"get to know or become aware of, usually accidentally",2,0,0,"It means to ""hear"""
+domun,world%1:05:00::,all of the living human inhabitants of the earth,2,1,1,"The more usual sense is the world itself, but it can mean earthly life or mankind."
+pén,punishment%1:04:00::,"the act of punishing, or the infliction of a penalty",2,1,0,"It refers to the punishment itself, not to the act of applying that punishment."
+imned,trial%1:11:00::,an annoying or frustrating or catastrophic event,2,0,0,"It means ""sorrow"", ""suffering"" or ""tribulation"""
+aingid,protect%2:33:00::,"shield from danger, injury, destruction, or damage",2,1,1,
+cocubus,conscience%1:07:00::,conformity to one's own sense of right conduct,2,1,0,"I think it is more the sense of right conduct itself, rather than conformity to it."
+is córae,peace%1:10:00::,a treaty to cease hostilities,2,0,0,"""córae"" alone means ""peace"". Including the copula like this means ""it is peace""."
+forband,superstition%1:09:00::,an irrational belief arising from ignorance or fear,2,1,1,
+sulbair,eloquent%5:00:00:articulate:00,"expressing yourself readily, clearly, effectively",2,1,1,
+rucce,pity%1:11:00::,an unfortunate development,2,0,0,It means shame.
+terchomrac nóib,congregation%1:04:00::,the act of congregating,2,1,0,"""terchomrac"" alone means an assembaly or gathering, so ""terchomrac nóib"" (lit. holy assembly) can mean ""congregation"". It really doesn't seem to be a set term or MWE, though, and the more common term word for congregation is ""comtherchomrac"". In any case, it is not a verbal noun. It refers to the actual gathering itself, not the act of gathering."
+spirut,spirit%1:07:00::,a fundamental emotional and activating principle determining one's character,2,1,0,"It means an incorporial being, like a ghost or angel"
+caín,bonny%5:00:00:beautiful:00,very pleasing to the eye,2,1,1,"This is a very twee translation, but sure"
+forgell,testimony%1:10:02::,something that serves as evidence,2,1,1,
+caínchomrac,benevolence%1:04:00::,an act intending or showing kindness and good will,2,1,1,"It's usually translated ""peace"" but surprisingly in our corpus ""benevolence"" seems the more common translation."
+innonn,ahead%4:02:02::,in a forward direction,2,0,0,"It means ""onwards"" or ""henceforth"""
+m múinid,learn%2:31:00::,gain knowledge or skills,2,0,0,"Ther is no reason for the infixed pronoun ""m"" here. With it this means something like ""teaching me"". ""múinid"" alone means ""to teach""."
+fiurt,miracle%1:11:01::,a marvellous event manifesting a supernatural act of a divine agent,2,1,1,
+ingreimm,persecution%1:04:00::,the act of persecuting (especially on the basis of race or religion),2,1,1,"The definition, while technically accurate, renders itself somewhat useless as a definition by relying on the verbal form of the concept being defined within the definition."
+asluí,get_off%2:32:00::,escape potentially unpleasant consequences; get away with a forbidden action,2,0,1,"It means to ""escape"" or ""evade""."
+fetarlicce,old_testament%1:10:00::,the collection of books comprising the sacred scripture of the Hebrews and recording their history as the chosen people; the first half of the Christian Bible,2,1,1,
+arléga,read%2:31:01::,"look at, interpret, and say out loud something that is written or printed",2,1,1,
+scél,fib%1:10:00::,a trivial lie,2,0,0,"It means a ""story"" or ""tale"""
+ellach,union%1:06:01::,a device on a national flag emblematic of the union of two or more sovereignties (typically in the upper inner corner),2,1,0,"Nothing to do with national flags. It just means a union, or a joining."
+censae,gentleness%1:07:00::,acting in a manner that is gentle and mild and even-tempered,2,1,1,
+aslach,seduction%1:04:00::,enticing someone astray from right behavior,2,1,1,
+duine,homo%1:05:00::,"any living or extinct member of the family Hominidae characterized by superior intelligence, articulate speech, and erect carriage",4,0,0,Wrong domain and completely anachronistic. It just means an individual person.
+guidid,bid%2:32:02::,ask for or request earnestly,4,0,1,"It means to ""beg"""
+iressach,close%5:00:00:accurate:00,marked by fidelity to an original,4,0,0,"It means ""faithful"" in the religious sense"
+scríbaid,spell%2:36:00::,write or name the letters that comprise the conventionally accepted form of (a word or part of a word),3,0,0,"It means to ""write"""
+cenn,end%1:04:02::,"(American football) a position on the line of scrimmage, designating players at each end of the defensive line",3,1,0,"Usually it means ""head"" but this leads to the extended meaning ""end point"". It has nothing to do with American football."
+rofinnadar,acknowledge%2:31:09::,accept (someone) to be what is claimed or accept their power and authority,3,0,0,"It means to ""discover"" or to ""find out"""
+olc,worse%3:00:02::,changed for the worse in health or fitness,3,0,0,"It means ""evil"", ""bad"" or ""wrong"". The interpretation ""worse"" would require the comparitive form of this adjective, which would be covered by the same headword, so perhaps I should say the translation is correct, but really, Old Irish shouldn't have a discrete lexeme for ""worse""."
+fer,husband%1:18:00::,a married man; a woman's partner in marriage,3,1,1,
+gním,workplace%1:06:00::,a place where work is done,3,0,0,"It means ""work"" only in the sense ""a work"" or ""work"" which is carried out, also ""a deed"" or ""action""."
+attá,experience%2:39:00::,go through (mental or physical states or experiences),3,0,0,"This is the substantive verb, to be."
+sund,here%4:02:00::,in or at this place; where the speaker or writer is,3,1,1,"Close enough, but not necessarily where the writer or speaker is themselves. It usually refers to a point in a passage of text."
+cuimrech,enslavement%1:26:00::,the state of being a slave,3,0,0,"It means a ""chain"", ""bond"" or ""binding"" hence the extended meaning ""captivity"", but no connection to slavery is necessary."
+imchomarc,salutation%1:10:02::,word of greeting used to begin a letter,3,0,0,"It means the act of ""enquiring"", or an ""enquiry"", ""question"" or ""interrogation""."
+bríathar,password%1:10:00::,a secret word or phrase known only to a restricted group,2,0,0,"It just means a ""word""."
+is,be%2:41:00::,"work in a specific place, with a specific subject, or in a specific function",2,1,0,This is the copula.
+arfoím,accept%2:31:03::,tolerate or accommodate oneself to,2,1,1,
+dobeir,bring%2:30:00::,bring into a different state,2,1,0,"I'm not sure enough about the definition to accept it. It generally just means ""gives"", ""places"" or ""brings""."
+ben,wife%1:18:00::,a married woman; a man's partner in marriage,2,1,1,"It is translated like this in Wb. quite often, but it would be nice if we could include the core meaning, ""woman""."
+buith,universe%1:17:00::,everything that exists anywhere,2,0,0,"It means the act of ""being"" or ""existing""."
+forcenn,end%1:18:00::,(football) the person who plays at one end of the line of scrimmage,2,1,0,"It means the ""end"" or ""final limit"", but references to football are anachronistic."
+cosmailius,counterpart%1:06:00::,a duplicate copy,2,0,0,"It means ""likeness"" or ""similarity""."
+attá,digest%2:31:03::,put up with something or somebody unpleasant,2,0,0,"This is the substantive verb, to be."
+fer,world%1:05:00::,all of the living human inhabitants of the earth,2,0,0,"It just means a ""man""."
+iress,faith%1:09:01::,complete confidence in a person or plan etc,2,1,0,It means faith in the religious sense.
+precept,sermon%1:10:01::,a moralistic rebuke,2,0,0,"I think it can have this translation, at least in some later texts, but it doesn't occur in our corpus. It just means the act of ""preaching"" or ""teaching"" religious material."
+fodaim,suffer%2:39:02::,undergo or suffer,2,1,1,"I think the definition is particularly poor, but not incorrect."
+bés,customs%1:21:00::,money collected under a tariff,2,0,0,"It means ""a custom"", singular, in the sense of something people of a certaing group or culture regularly do."
+caraid,love%2:37:01::,be enamored or in love with,2,1,1,
+foídid,air%2:32:01::,"broadcast over the airwaves, as in radio or television",2,0,0,"It means ""to send"". Obviously the definition is anachronistic."
+airde,sign%1:10:01::,a gesture that is part of a sign language,2,1,0,"No sign language in Medieval Ireland. It just means ""a sign"" in the basic sense."
+dobeir,inflict%2:32:00::,impose something unpleasant,2,1,1,"Unusual translation, but possible."
+ord,rank_and_file%1:14:00::,the ordinary members of an organization (such as the enlisted soldiers of an army),2,0,0,"It can mean ""rank"", ""degree"" or ""order"", but not ""rank and file""."
+precept,doctrine%1:09:00::,a belief (or system of beliefs) accepted as authoritative by some group or school,2,0,0,I think it refers specifically to the act of preaching rather than the content which is being preached.

@@ -2,7 +2,7 @@
   definition:
   - love — have a great affection or liking for
   hypernym:
-  - 89147749-v
+  - 88320636-v
   ili: i30611
   members:
   - caraid
@@ -12,7 +12,7 @@
   - wish, care, like — to hope, to desire or to prefer to have something, or to do
     something
   hypernym:
-  - 89147749-v
+  - 88320636-v
   ili: i30849
   members:
   - dofuthraccair
@@ -26,4 +26,13 @@
   ili: i30543
   members:
   - dodúrig
+  partOfSpeech: v
+89162177-v:
+  definition:
+  - love — be enamored or in love with
+  hypernym:
+  - 80312255-v
+  ili: i30612
+  members:
+  - caraid
   partOfSpeech: v

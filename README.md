@@ -38,6 +38,8 @@ pipeline.
 | `data/sga_incomplete.senses`, `data/sga_incomplete.results_AD.xlsx` | Word sense disambiguation candidates for the English side, with the annotator's verdicts. |
 | `data/sense_corrections.csv`, `data/pos_corrections.csv` | Manual corrections to the disambiguated senses and parts of speech. |
 | `data/OI_Combined.review.csv`, `data/OI_Combined.corrections.csv` | A second batch of reviewed candidates and how the reviewer's notes were acted on. |
+| `data/All_Tokenised_OI.review.csv` | Candidates for review from the extended corpus (`All_Tokenised_OI.conllu`, ~410 more Würzburg glosses): only those that the new sentences make possible and that are not already in the wordnet. |
+| `data/All_Tokenised_OI.corrections.csv` | How the reviewer's notes on `All_Tokenised_OI.review.csv` were acted on (same columns as `OI_Combined.corrections.csv`). |
 | `data/priority_concepts.csv` | English synsets ranked by how useful they are to translate next. |
 | `downloads.toml` | The released versions of the wordnet. |
 | `settings.toml`, `branding/` | Configuration and branding for the [EWE](https://github.com/jmccrae/ewe) wordnet editor. |

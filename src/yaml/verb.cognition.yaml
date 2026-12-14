@@ -113,6 +113,8 @@
   members:
   - léigend
   partOfSpeech: v
+  similar:
+  - 89811632-v
 84790345-v:
   definition:
   - assume, presume, take for granted — take to be the case or to be true; accept
@@ -123,6 +125,25 @@
   members:
   - arfoím
   partOfSpeech: v
+87783111-v:
+  definition:
+  - accept, live with, swallow — tolerate or accommodate oneself to
+  hypernym:
+  - 89147749-v
+  ili: i25065
+  members:
+  - arfoím
+  partOfSpeech: v
+88320636-v:
+  definition:
+  - learn, hear, get word, get wind, pick up, find out, get a line, discover, see
+    — get to know or become aware of, usually accidentally
+  hypernym:
+  - 89147749-v
+  ili: i24755
+  members:
+  - rofinnadar
+  partOfSpeech: v
 88683135-v:
   definition:
   - know, cognize, cognise — be cognizant or aware of a fact or a specific piece of
@@ -131,6 +152,17 @@
   members:
   - rofinnadar
   partOfSpeech: v
+89811632-v:
+  definition:
+  - read — look at, interpret, and say out loud something that is written or printed
+  hypernym:
+  - 89147749-v
+  ili: i24882
+  members:
+  - arléga
+  partOfSpeech: v
+  similar:
+  - 84706651-v
 89879061-v:
   definition:
   - think, believe, consider, conceive — judge or regard; look upon; judge

@@ -7,6 +7,15 @@
   members:
   - fích
   partOfSpeech: n
+82161412-n:
+  definition:
+  - assembly — a group of persons who are gathered together for a common purpose
+  hypernym:
+  - 87408038-n
+  ili: i80052
+  members:
+  - terchomrac
+  partOfSpeech: n
 82235376-n:
   definition:
   - order, ordering, ordination — logical or comprehensible arrangement of separate
@@ -96,7 +105,6 @@
   definition:
   - pair — two people considered as a unit
   hypernym:
-  - 87408038-n
   - 82326633-n
   ili: i79228
   members:
@@ -125,6 +133,8 @@
   definition:
   - community — a group of people having a religion, ethnic, profession, or other
     particular characteristic in common
+  hypernym:
+  - 82326633-n
   members:
   - muinter
   partOfSpeech: n

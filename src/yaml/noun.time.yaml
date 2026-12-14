@@ -53,6 +53,15 @@
   members:
   - aimser
   partOfSpeech: n
+86010845-n:
+  definition:
+  - terminus ad quem, terminal point, limit — final or latest limiting point
+  hypernym:
+  - 84080689-n
+  ili: i117486
+  members:
+  - forcenn
+  partOfSpeech: n
 88030736-n:
   definition:
   - day, twenty-four hours, twenty-four hour period, 24-hour interval, solar day,

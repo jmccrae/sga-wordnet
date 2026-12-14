@@ -25,6 +25,8 @@ sain:
     sense:
     - id: 'sain%3:00:02::'
       synset: 82674462-a
+    - id: 'sain%3:00:00::'
+      synset: 85451944-a
   s:
     form:
     - saini
@@ -34,8 +36,6 @@ sain:
     sense:
     - id: sain%5:00:00:???:00
       synset: 83880759-s
-    - id: sain%5:00:01:???:00
-      synset: 85451944-s
 sainred:
   n:
     form:
@@ -49,10 +49,10 @@ sainred:
     - id: 'sainred%1:07:01::'
       synset: 84937696-n
 sainredach:
-  s:
+  a:
     sense:
-    - id: sainredach%5:00:00:???:00
-      synset: 85068063-s
+    - id: 'sainredach%3:00:00::'
+      synset: 85068063-a
 salann:
   n:
     sense:
@@ -116,6 +116,11 @@ scríbend:
     sense:
     - id: 'scríbend%1:10:00::'
       synset: 86012398-n
+scél:
+  n:
+    sense:
+    - id: 'scél%1:10:00::'
+      synset: 87636471-n
 sechithir:
   v:
     form:
@@ -150,12 +155,12 @@ seircid:
     - id: 'seircid%2:30:00::'
       synset: 83261153-v
 sen:
-  s:
+  a:
     form:
     - sinu
     sense:
-    - id: sen%5:00:00:???:00
-      synset: 86128746-s
+    - id: 'sen%3:00:00::'
+      synset: 86128746-a
 senatóir:
   n:
     form:
@@ -205,6 +210,11 @@ siur:
     sense:
     - id: 'siur%1:18:00::'
       synset: 82981057-n
+slabrad:
+  n:
+    sense:
+    - id: 'slabrad%1:06:00::'
+      synset: 83108579-n
 slond:
   n:
     form:
@@ -300,6 +310,11 @@ soíre:
     sense:
     - id: 'soíre%1:26:00::'
       synset: 85663906-n
+spirut:
+  n:
+    sense:
+    - id: 'spirut%1:18:00::'
+      synset: 89445900-n
 sreth:
   n:
     form:
@@ -339,6 +354,11 @@ suidiugud:
     sense:
     - id: 'suidiugud%1:15:00::'
       synset: 82089450-n
+sulbair:
+  a:
+    sense:
+    - id: 'sulbair%3:00:00::'
+      synset: 86084408-a
 sulbaire:
   n:
     form:
@@ -356,6 +376,8 @@ sund:
     sense:
     - id: 'sund%4:02:00::'
       synset: 88461784-r
+    - id: 'sund%4:02:01::'
+      synset: 85444984-r
 superlait:
   n:
     form:
@@ -367,6 +389,11 @@ superlait:
       synset: 82524886-n
     - id: 'superlait%1:10:01::'
       synset: 82460337-n
+sáib:
+  a:
+    sense:
+    - id: 'sáib%3:00:00::'
+      synset: 89973198-a
 séol:
   n:
     form:

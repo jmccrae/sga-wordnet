@@ -1,3 +1,8 @@
+idbart:
+  n:
+    sense:
+    - id: 'idbart%1:04:00::'
+      synset: 80758029-n
 ifern:
   n:
     form:
@@ -96,6 +101,11 @@ immfolngai:
     sense:
     - id: 'immfolngai%2:36:00::'
       synset: 88847701-v
+imned:
+  n:
+    sense:
+    - id: 'imned%1:26:00::'
+      synset: 81672440-n
 imḟognam:
   n:
     form:
@@ -141,6 +151,11 @@ incoisig:
     sense:
     - id: 'incoisig%2:32:00::'
       synset: 82949802-v
+indarpe:
+  n:
+    sense:
+    - id: 'indarpe%1:04:00::'
+      synset: 80573560-n
 indas:
   n:
     form:
@@ -185,6 +200,11 @@ ingen:
       synset: 82479076-n
     - id: 'ingen%1:08:01::'
       synset: 86711552-n
+ingreimm:
+  n:
+    sense:
+    - id: 'ingreimm%1:04:00::'
+      synset: 82512177-n
 inmedónach:
   a:
     form:
@@ -215,6 +235,13 @@ inne:
       synset: 86874665-n
     - id: 'inne%1:07:05::'
       synset: 80979221-n
+innonn:
+  r:
+    sense:
+    - id: 'innonn%4:02:00::'
+      synset: 82722288-r
+    - id: 'innonn%4:02:01::'
+      synset: 81743463-r
 insamlathar:
   v:
     form:

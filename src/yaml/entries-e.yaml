@@ -5,6 +5,11 @@ eirp:
     sense:
     - id: 'eirp%1:05:00::'
       synset: 85567530-n
+ellach:
+  n:
+    sense:
+    - id: 'ellach%1:04:00::'
+      synset: 87649149-n
 emnad:
   n:
     form:
@@ -55,6 +60,11 @@ epert:
     sense:
     - id: 'epert%1:10:00::'
       synset: 81092558-n
+epistil:
+  n:
+    sense:
+    - id: 'epistil%1:10:00::'
+      synset: 82353442-n
 ernail:
   n:
     sense:
@@ -74,6 +84,16 @@ erochuir:
     sense:
     - id: 'erochuir%1:08:00::'
       synset: 88705215-n
+esséirge:
+  n:
+    sense:
+    - id: 'esséirge%1:11:00::'
+      synset: 81376900-n
+etardibe:
+  n:
+    sense:
+    - id: 'etardibe%1:22:00::'
+      synset: 81501952-n
 etargne:
   n:
     form:

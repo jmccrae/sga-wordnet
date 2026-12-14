@@ -36,11 +36,20 @@
   members:
   - pridchid
   partOfSpeech: v
+81654021-v:
+  definition:
+  - inflict, bring down, visit, impose — impose something unpleasant
+  hypernym:
+  - 89147749-v
+  ili: i25439
+  members:
+  - dobeir
+  partOfSpeech: v
 82636562-v:
   definition:
   - order, prescribe, dictate — issue commands or orders for
   hypernym:
-  - 89147749-v
+  - 81654021-v
   ili: i25433
   members:
   - forcongair
@@ -112,6 +121,25 @@
   members:
   - asbeir
   partOfSpeech: v
+85147005-v:
+  definition:
+  - beg, implore, pray — call upon in supplication; entreat
+  hypernym:
+  - 82807350-v
+  ili: i25492
+  members:
+  - guidid
+  partOfSpeech: v
+85722179-v:
+  definition:
+  - shout, shout out, cry, call, yell, scream, holler, hollo, squall — utter a sudden
+    loud cry
+  hypernym:
+  - 80902494-v
+  ili: i26178
+  members:
+  - dogair
+  partOfSpeech: v
 85784188-v:
   definition:
   - say, suppose — express a supposition
@@ -129,6 +157,15 @@
   ili: i26269
   members:
   - sluindid
+  partOfSpeech: v
+86736794-v:
+  definition:
+  - call, send for — order, request, or command to come
+  hypernym:
+  - 82807350-v
+  ili: i25642
+  members:
+  - dogair
   partOfSpeech: v
 86941814-v:
   definition:
@@ -159,6 +196,8 @@
   members:
   - asbeir
   partOfSpeech: v
+  similar:
+  - 81238184-v
 87880758-v:
   definition:
   - write — communicate or express by writing
@@ -203,4 +242,5 @@
   ili: i25800
   members:
   - forcain
+  - múinid
   partOfSpeech: v

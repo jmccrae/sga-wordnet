@@ -2,7 +2,6 @@
   definition:
   - craft, craftsmanship, workmanship — skill in an occupation or trade
   hypernym:
-  - 84643561-n
   - 83142023-n
   ili: i66541
   members:
@@ -106,6 +105,16 @@
   ili: i68061
   members:
   - cretem
+  partOfSpeech: n
+82304727-n:
+  definition:
+  - superstition, superstitious notion — an irrational belief arising from ignorance
+    or fear
+  hypernym:
+  - 82055471-n
+  ili: i68105
+  members:
+  - forband
   partOfSpeech: n
 83081164-n:
   definition:
@@ -322,6 +331,16 @@
   members:
   - ifern
   partOfSpeech: n
+88088499-n:
+  definition:
+  - worldly concern, earthly concern, world, earth — the concerns of this life as
+    distinguished from heaven and the afterlife
+  hypernym:
+  - 89159375-n
+  ili: i66718
+  members:
+  - domun
+  partOfSpeech: n
 88128664-n:
   definition:
   - information — knowledge acquired through study or experience or instruction
@@ -377,7 +396,6 @@
   definition:
   - species — a specific kind of something
   hypernym:
-  - 85625817-n
   - 80707623-n
   ili: i67588
   members:

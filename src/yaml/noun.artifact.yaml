@@ -7,6 +7,16 @@
   members:
   - dítiu
   partOfSpeech: n
+81021755-n:
+  definition:
+  - prison, prison house — a correctional institution where persons are confined while
+    on trial or for punishment
+  hypernym:
+  - 87353277-n
+  ili: i57685
+  members:
+  - carcar
+  partOfSpeech: n
 82118563-n:
   definition:
   - net — a trap made of netting to catch fish or birds or insects
@@ -25,6 +35,16 @@
   ili: i61038
   members:
   - arm
+  partOfSpeech: n
+83108579-n:
+  definition:
+  - chain — a series of (usually metal) rings or links fitted into one another to
+    make a flexible ligament
+  hypernym:
+  - 87353277-n
+  ili: i51733
+  members:
+  - slabrad
   partOfSpeech: n
 83122893-n:
   definition:
@@ -159,6 +179,15 @@
   members:
   - druimmchlae
   - druimmchlí
+  partOfSpeech: n
+89222370-n:
+  definition:
+  - altar — a raised structure on which gifts or sacrifices to a god are made
+  hypernym:
+  - 87353277-n
+  ili: i49947
+  members:
+  - altóir
   partOfSpeech: n
 89451188-n:
   definition:

@@ -84,6 +84,11 @@ adiacht:
     sense:
     - id: 'adiacht%1:10:00::'
       synset: 83575217-n
+adnoí:
+  v:
+    sense:
+    - id: 'adnoí%2:40:00::'
+      synset: 82164542-v
 adrad:
   n:
     sense:
@@ -263,6 +268,11 @@ aingel:
     sense:
     - id: 'aingel%1:18:00::'
       synset: 85876304-n
+aingid:
+  v:
+    sense:
+    - id: 'aingid%2:33:00::'
+      synset: 88121702-v
 ainm:
   n:
     form:
@@ -400,6 +410,8 @@ airde:
     sense:
     - id: 'airde%1:03:00::'
       synset: 83853491-n
+    - id: 'airde%1:10:01::'
+      synset: 87446207-n
 airde ningnai:
   n:
     reconstructed: true
@@ -485,6 +497,13 @@ aitherrechtaigthe:
     sense:
     - id: 'aitherrechtaigthe%1:10:00::'
       synset: 86697922-n
+aithirge:
+  n:
+    sense:
+    - id: 'aithirge%1:12:00::'
+      synset: 83733111-n
+    - id: 'aithirge%1:04:01::'
+      synset: 89928979-n
 aitrebthaid:
   n:
     form:
@@ -536,6 +555,11 @@ alt menman:
       synset: 89159375-n
     - id: 'alt_menman%1:26:01::'
       synset: 86747513-n
+altóir:
+  n:
+    sense:
+    - id: 'altóir%1:06:00::'
+      synset: 89222370-n
 amal:
   r:
     form:
@@ -560,6 +584,11 @@ amm:
     sense:
     - id: 'amm%1:03:00::'
       synset: 89941866-n
+anaid:
+  v:
+    sense:
+    - id: 'anaid%2:38:00::'
+      synset: 89962649-v
 analach:
   n:
     form:
@@ -588,11 +617,23 @@ anmandae:
     sense:
     - id: 'anmandae%1:03:00::'
       synset: 80717417-n
+ansae:
+  a:
+    sense:
+    - id: 'ansae%3:00:00::'
+      synset: 88677086-a
 antepeneuilt:
   n:
     sense:
     - id: 'antepeneuilt%1:10:00::'
       synset: 85077128-n
+apstal:
+  n:
+    sense:
+    - id: 'apstal%1:18:00::'
+      synset: 85693412-n
+    - id: 'apstal%1:18:01::'
+      synset: 87667033-n
 ar:
   r:
     sense:
@@ -626,6 +667,8 @@ arfoím:
       synset: 84790345-v
     - id: 'arfoím%2:40:01::'
       synset: 82191862-v
+    - id: 'arfoím%2:31:02::'
+      synset: 87783111-v
 argumeint:
   n:
     sense:
@@ -653,6 +696,11 @@ aricc:
       synset: 80821015-v
     - id: 'aricc%2:36:02::'
       synset: 83969036-v
+arléga:
+  v:
+    sense:
+    - id: 'arléga%2:31:00::'
+      synset: 89811632-v
 arm:
   n:
     form:
@@ -662,7 +710,7 @@ arm:
     - id: 'arm%1:06:00::'
       synset: 82982330-n
 arsaid:
-  s:
+  a:
     form:
     - arsaidi
     - arside
@@ -670,8 +718,8 @@ arsaid:
     - arsidni
     - narsidib
     sense:
-    - id: arsaid%5:00:00:???:00
-      synset: 86128746-s
+    - id: 'arsaid%3:00:00::'
+      synset: 86128746-a
 articol:
   n:
     form:
@@ -768,6 +816,11 @@ asingaib:
     sense:
     - id: 'asingaib%2:42:00::'
       synset: 85562732-v
+aslach:
+  n:
+    sense:
+    - id: 'aslach%1:04:00::'
+      synset: 86126618-n
 aslena:
   v:
     form:
@@ -778,6 +831,11 @@ aslena:
     sense:
     - id: 'aslena%2:30:00::'
       synset: 82339519-v
+asluí:
+  v:
+    sense:
+    - id: 'asluí%2:38:00::'
+      synset: 87766028-v
 atbaill:
   v:
     form:
@@ -961,6 +1019,11 @@ aue:
     sense:
     - id: 'aue%1:18:00::'
       synset: 87162063-n
+aurlatu:
+  n:
+    sense:
+    - id: 'aurlatu%1:04:00::'
+      synset: 84777211-n
 áirem:
   n:
     form:

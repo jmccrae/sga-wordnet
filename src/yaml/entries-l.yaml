@@ -142,12 +142,12 @@ locdatu:
     - id: 'locdatu%1:03:00::'
       synset: 89502279-n
 loor:
-  s:
+  a:
     form:
     - lour
     sense:
-    - id: loor%5:00:00:???:00
-      synset: 87527017-s
+    - id: 'loor%3:00:00::'
+      synset: 87527017-a
 lubair:
   n:
     sense:
