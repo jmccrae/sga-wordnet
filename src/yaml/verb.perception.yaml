@@ -17,13 +17,31 @@
   members:
   - fodaim
   partOfSpeech: v
+85806157-v:
+  definition:
+  - hear — perceive (sound) via the auditory sense
+  hypernym:
+  - 88320636-v
+  ili: i32603
+  members:
+  - rocluinethar
+  partOfSpeech: v
 87058334-v:
   definition:
   - find, observe, discover, detect, notice — discover or determine the existence,
     presence, or fact of by perception with the eyes
   hypernym:
-  - 89147749-v
+  - 88320636-v
   ili: i32526
   members:
   - aricc
+  partOfSpeech: v
+87225129-v:
+  definition:
+  - suffer, meet — undergo or suffer
+  hypernym:
+  - 80000309-v
+  ili: i32311
+  members:
+  - fodaim
   partOfSpeech: v

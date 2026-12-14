@@ -17,6 +17,15 @@
   members:
   - machdad
   partOfSpeech: n
+81075311-n:
+  definition:
+  - miracle — a marvellous event manifesting a supernatural act of a divine agent
+  hypernym:
+  - 87242000-n
+  ili: i74994
+  members:
+  - fiurt
+  partOfSpeech: n
 81165486-n:
   definition:
   - cause — events that provide the generative force that is the origin of something
@@ -25,6 +34,16 @@
   ili: i75195
   members:
   - accuis
+  partOfSpeech: n
+81376900-n:
+  definition:
+  - Resurrection of Jesus, Resurrection, Christ's Resurrection, Resurrection of Christ
+    — (New Testament) the rising of Christ on the third day after the Crucifixion
+  hypernym:
+  - 81075311-n
+  ili: i75116
+  members:
+  - esséirge
   partOfSpeech: n
 81665085-n:
   definition:

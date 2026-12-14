@@ -52,6 +52,11 @@ glan:
     sense:
     - id: 'glan%3:00:00::'
       synset: 80831511-a
+glanaid:
+  v:
+    sense:
+    - id: 'glanaid%2:35:00::'
+      synset: 87977833-v
 glúas:
   n:
     form:
@@ -221,6 +226,8 @@ guidid:
     sense:
     - id: 'guidid%2:32:00::'
       synset: 88745763-v
+    - id: 'guidid%2:32:01::'
+      synset: 85147005-v
 guth:
   n:
     form:

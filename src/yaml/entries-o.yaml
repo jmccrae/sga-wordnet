@@ -76,6 +76,8 @@ ord:
     sense:
     - id: 'ord%1:14:00::'
       synset: 82235376-n
+    - id: 'ord%1:26:01::'
+      synset: 82833728-n
 oín:
   a:
     sense:

@@ -1,3 +1,12 @@
+80080275-n:
+  definition:
+  - captivity, imprisonment, incarceration, immurement — the state of being imprisoned
+  hypernym:
+  - 86163603-n
+  ili: i110503
+  members:
+  - cuimrech
+  partOfSpeech: n
 80492312-n:
   definition:
   - lack, deficiency, want — the state of needing something that is absent or unavailable
@@ -15,6 +24,7 @@
   ili: i112938
   members:
   - fochith
+  - imned
   partOfSpeech: n
 81937208-n:
   definition:
@@ -48,7 +58,6 @@
   definition:
   - Passion, Passion of Christ — the suffering of Jesus at the Crucifixion
   hypernym:
-  - 88128664-n
   - 83260941-n
   ili: i112227
   members:
@@ -62,6 +71,25 @@
   ili: i112835
   members:
   - grád
+  - ord
+  partOfSpeech: n
+82865786-n:
+  definition:
+  - shame, disgrace, ignominy — a state of dishonor
+  hypernym:
+  - 86163603-n
+  ili: i112893
+  members:
+  - rucce
+  partOfSpeech: n
+83259692-n:
+  definition:
+  - peace — harmonious relations; freedom from disputes
+  hypernym:
+  - 86163603-n
+  ili: i110347
+  members:
+  - córae
   partOfSpeech: n
 83260941-n:
   definition:
@@ -198,4 +226,13 @@
   ili: i112940
   members:
   - éicen
+  partOfSpeech: n
+89609450-n:
+  definition:
+  - reign, sovereignty — royal authority; the dominion of a monarch
+  hypernym:
+  - 82226985-n
+  ili: i112910
+  members:
+  - flaith
   partOfSpeech: n

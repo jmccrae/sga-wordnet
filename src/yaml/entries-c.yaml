@@ -46,6 +46,13 @@ caraid:
     sense:
     - id: 'caraid%2:37:00::'
       synset: 80312255-v
+    - id: 'caraid%2:37:01::'
+      synset: 89162177-v
+carcar:
+  n:
+    sense:
+    - id: 'carcar%1:06:00::'
+      synset: 81021755-n
 cathair:
   n:
     form:
@@ -65,6 +72,18 @@ cathrar:
     sense:
     - id: 'cathrar%1:18:00::'
       synset: 82583182-n
+caín:
+  a:
+    sense:
+    - id: 'caín%3:00:00::'
+      synset: 88070441-a
+    - id: 'caín%3:00:01::'
+      synset: 80500800-a
+caínchomrac:
+  n:
+    sense:
+    - id: 'caínchomrac%1:04:00::'
+      synset: 82664165-n
 cedacht:
   r:
     form:
@@ -72,6 +91,11 @@ cedacht:
     sense:
     - id: 'cedacht%4:02:00::'
       synset: 84192411-r
+ceist:
+  n:
+    sense:
+    - id: 'ceist%1:10:00::'
+      synset: 89847798-n
 cenn:
   n:
     form:
@@ -85,6 +109,13 @@ cenn:
     sense:
     - id: 'cenn%1:08:00::'
       synset: 87743699-n
+    - id: 'cenn%1:15:01::'
+      synset: 83460528-n
+censae:
+  n:
+    sense:
+    - id: 'censae%1:07:00::'
+      synset: 89274856-n
 cenél:
   n:
     form:
@@ -217,6 +248,11 @@ cochae:
     sense:
     - id: 'cochae%1:08:00::'
       synset: 86466983-n
+cocubus:
+  n:
+    sense:
+    - id: 'cocubus%1:16:00::'
+      synset: 89484225-n
 coibdelach:
   n:
     form:
@@ -244,14 +280,14 @@ coibne:
     - id: 'coibne%1:18:00::'
       synset: 86919753-n
 coibnestae:
-  s:
+  a:
     form:
     - cobnesta
     - coibnesta
     - coibnestai
     sense:
-    - id: coibnestae%5:00:00:???:00
-      synset: 81762366-s
+    - id: 'coibnestae%3:00:00::'
+      synset: 81762366-a
 coibnius:
   n:
     form:
@@ -299,18 +335,10 @@ coitchenn:
     sense:
     - id: 'coitchenn%3:00:02::'
       synset: 88157406-a
-  s:
-    form:
-    - choitchen
-    - coitchen
-    - coitchena
-    - coitchenna
-    - coitchin
-    sense:
-    - id: coitchenn%5:00:00:???:00
-      synset: 88638420-s
-    - id: coitchenn%5:00:01:???:00
-      synset: 83199480-s
+    - id: 'coitchenn%3:00:00::'
+      synset: 88638420-a
+    - id: 'coitchenn%3:00:01::'
+      synset: 83199480-a
 colinn:
   n:
     form:
@@ -324,14 +352,14 @@ coll:
     - id: 'coll%1:20:00::'
       synset: 85037748-n
 colnide:
+  a:
+    sense:
+    - id: 'colnide%3:00:00::'
+      synset: 81284145-a
   n:
     sense:
     - id: 'colnide%1:03:00::'
       synset: 84675829-n
-  s:
-    sense:
-    - id: colnide%5:00:01:???:00
-      synset: 81284145-s
 colnide aicnetae:
   n:
     reconstructed: true
@@ -445,12 +473,12 @@ compert:
     - id: 'compert%1:09:00::'
       synset: 85625817-n
 comroircnech:
-  s:
+  a:
     form:
     - comroirnich
     sense:
-    - id: comroircnech%5:00:00:???:00
-      synset: 80733311-s
+    - id: 'comroircnech%3:00:00::'
+      synset: 80733311-a
 comthinól:
   n:
     form:
@@ -616,6 +644,11 @@ corp:
     sense:
     - id: 'corp%1:08:00::'
       synset: 88820217-n
+coscrad:
+  n:
+    sense:
+    - id: 'coscrad%1:04:00::'
+      synset: 85483281-n
 cosmail:
   a:
     form:
@@ -768,6 +801,8 @@ cuimrech:
     sense:
     - id: 'cuimrech%1:06:00::'
       synset: 85270420-n
+    - id: 'cuimrech%1:26:01::'
+      synset: 80080275-n
 cuit:
   n:
     form:
@@ -776,12 +811,12 @@ cuit:
     - id: 'cuit%1:21:00::'
       synset: 89918497-n
 cuitbedach:
-  s:
+  a:
     form:
     - cuitbedcha
     sense:
-    - id: cuitbedach%5:00:00:???:00
-      synset: 89820800-s
+    - id: 'cuitbedach%3:00:00::'
+      synset: 89820800-a
 cumachtae:
   n:
     form:
@@ -912,26 +947,10 @@ cétnae:
     sense:
     - id: 'cétnae%3:00:00::'
       synset: 88080213-a
-  s:
-    form:
-    - cetna
-    - cetne
-    - chéthnai
-    - chétna
-    - chétne
-    - chétni
-    - cétna
-    - cétne
-    - cétni
-    sense:
-    - id: cétnae%5:00:01:???:00
-      synset: 80101918-s
+    - id: 'cétnae%3:00:01::'
+      synset: 80101918-a
 cétnaide:
-  n:
-    sense:
-    - id: 'cétnaide%1:10:01::'
-      synset: 87143287-n
-  s:
+  a:
     form:
     - cetnide
     - cetnidi
@@ -944,10 +963,14 @@ cétnaide:
     - cétnide
     - cétnidi
     sense:
-    - id: cétnaide%5:00:00:???:00
-      synset: 89677527-s
-    - id: cétnaide%5:00:02:???:00
-      synset: 87831006-s
+    - id: 'cétnaide%3:00:00::'
+      synset: 89677527-a
+    - id: 'cétnaide%3:00:01::'
+      synset: 87831006-a
+  n:
+    sense:
+    - id: 'cétnaide%1:10:01::'
+      synset: 87143287-n
 cíall:
   n:
     form:
@@ -1003,3 +1026,8 @@ cóis:
     sense:
     - id: 'cóis%1:10:00::'
       synset: 85884946-n
+córae:
+  n:
+    sense:
+    - id: 'córae%1:26:00::'
+      synset: 83259692-n

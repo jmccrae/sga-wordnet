@@ -167,7 +167,6 @@
   hypernym:
   - 81819714-n
   - 84080689-n
-  - 89282369-n
   ili: i63940
   members:
   - fot
@@ -255,6 +254,15 @@
   ili: i63463
   members:
   - nert
+  partOfSpeech: n
+87677982-n:
+  definition:
+  - penalty — the disadvantage or painful consequences of an action or condition
+  hypernym:
+  - 80979221-n
+  ili: i64122
+  members:
+  - pén
   partOfSpeech: n
 87812825-n:
   definition:
@@ -348,6 +356,16 @@
   ili: i62729
   members:
   - dílse
+  partOfSpeech: n
+89274856-n:
+  definition:
+  - gentleness, softness, mildness — acting in a manner that is gentle and mild and
+    even-tempered
+  hypernym:
+  - 89372624-n
+  ili: i62796
+  members:
+  - censae
   partOfSpeech: n
 89282369-n:
   definition:

@@ -1,3 +1,10 @@
+dag:
+  a:
+    sense:
+    - id: 'dag%3:00:01::'
+      synset: 88070441-a
+    - id: 'dag%3:00:00::'
+      synset: 81942089-a
 dano:
   r:
     form:
@@ -96,20 +103,15 @@ derb:
     sense:
     - id: 'derb%3:00:01::'
       synset: 85386698-a
-  s:
-    form:
-    - deirb
-    - deirbbæ
-    sense:
-    - id: derb%5:00:00:???:00
-      synset: 82720354-s
+    - id: 'derb%3:00:00::'
+      synset: 82720354-a
 derg:
-  s:
+  a:
     form:
     - derc
     sense:
-    - id: derg%5:00:00:???:00
-      synset: 83509694-s
+    - id: 'derg%3:00:00::'
+      synset: 83509694-a
 desimrecht:
   n:
     form:
@@ -246,6 +248,10 @@ dobeir:
       synset: 80766191-v
     - id: 'dobeir%2:31:04::'
       synset: 83866191-v
+    - id: 'dobeir%2:38:05::'
+      synset: 81630947-v
+    - id: 'dobeir%2:32:06::'
+      synset: 81654021-v
 dobríathar:
   n:
     form:
@@ -384,6 +390,15 @@ dofúarat:
     sense:
     - id: 'dofúarat%2:42:00::'
       synset: 80257304-v
+dogair:
+  v:
+    sense:
+    - id: 'dogair%2:32:00::'
+      synset: 85722179-v
+    - id: 'dogair%2:32:01::'
+      synset: 86736794-v
+    - id: 'dogair%2:41:02::'
+      synset: 81238184-v
 dogaítha:
   v:
     form:
@@ -447,6 +462,11 @@ dogní:
       synset: 89978634-v
     - id: 'dogní%2:41:03::'
       synset: 87848353-v
+doindnaig:
+  v:
+    sense:
+    - id: 'doindnaig%2:40:00::'
+      synset: 82935786-v
 doinscanna:
   v:
     form:
@@ -466,6 +486,15 @@ domoinethar:
     sense:
     - id: 'domoinethar%2:31:00::'
       synset: 89879061-v
+domun:
+  n:
+    sense:
+    - id: 'domun%1:05:00::'
+      synset: 81602495-n
+    - id: 'domun%1:17:01::'
+      synset: 83808917-n
+    - id: 'domun%1:09:02::'
+      synset: 88088499-n
 doróscai:
   v:
     form:
@@ -566,6 +595,11 @@ druimmchlí:
     sense:
     - id: 'druimmchlí%1:06:00::'
       synset: 88144665-n
+dualaig:
+  n:
+    sense:
+    - id: 'dualaig%1:04:00::'
+      synset: 84386753-n
 dub:
   a:
     sense:
@@ -739,19 +773,8 @@ díles:
     sense:
     - id: 'díles%3:00:01::'
       synset: 86652407-a
-  s:
-    form:
-    - diles
-    - dilis
-    - dilsi
-    - dílis
-    - dílius
-    - dílsi
-    - ṅdiles
-    - ṅdílsi
-    sense:
-    - id: díles%5:00:00:???:00
-      synset: 88697422-s
+    - id: 'díles%3:00:00::'
+      synset: 88697422-a
 dílmain:
   a:
     form:
@@ -814,7 +837,7 @@ díṡruthaigidir:
     - id: 'díṡruthaigidir%2:30:00::'
       synset: 88644498-v
 díṡruthigthe:
-  s:
+  a:
     form:
     - diaruidigthe
     - dirrudigthi
@@ -827,8 +850,8 @@ díṡruthigthe:
     - ndíruidigthe
     - ṅdirruidigthe
     sense:
-    - id: díṡruthigthe%5:00:00:???:00
-      synset: 83007569-s
+    - id: 'díṡruthigthe%3:00:00::'
+      synset: 83007569-a
 díṡruthigud:
   n:
     form:

@@ -102,6 +102,11 @@ mesrugud:
     sense:
     - id: 'mesrugud%1:07:00::'
       synset: 86693725-n
+mess:
+  n:
+    sense:
+    - id: 'mess%1:04:00::'
+      synset: 86936713-n
 mod:
   n:
     form:
@@ -159,7 +164,7 @@ muir:
     - id: 'muir%1:17:00::'
       synset: 87200862-n
 már:
-  s:
+  a:
     form:
     - maa
     - maam
@@ -180,8 +185,8 @@ már:
     - móo
     - mór
     sense:
-    - id: már%5:00:00:???:00
-      synset: 80163161-s
+    - id: 'már%3:00:00::'
+      synset: 80163161-a
 máthair:
   n:
     form:
@@ -226,10 +231,15 @@ míl:
     - id: 'míl%1:18:00::'
       synset: 88280822-n
 místae:
-  s:
+  a:
     sense:
-    - id: místae%5:00:00:???:00
-      synset: 87563551-s
+    - id: 'místae%3:00:00::'
+      synset: 87563551-a
+múinid:
+  v:
+    sense:
+    - id: 'múinid%2:32:00::'
+      synset: 88844957-v
 mút:
   n:
     form:

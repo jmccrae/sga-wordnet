@@ -36,6 +36,8 @@ fer:
     sense:
     - id: 'fer%1:18:00::'
       synset: 85190976-n
+    - id: 'fer%1:18:01::'
+      synset: 85455961-n
 fers:
   n:
     form:
@@ -46,6 +48,11 @@ fers:
     sense:
     - id: 'fers%1:10:00::'
       synset: 87796683-n
+fetarlicce:
+  n:
+    sense:
+    - id: 'fetarlicce%1:10:00::'
+      synset: 80399572-n
 fid:
   n:
     form:
@@ -99,6 +106,18 @@ fisid:
     sense:
     - id: 'fisid%1:18:00::'
       synset: 84705137-n
+fiurt:
+  n:
+    sense:
+    - id: 'fiurt%1:11:00::'
+      synset: 81075311-n
+flaith:
+  n:
+    sense:
+    - id: 'flaith%1:15:00::'
+      synset: 81791004-n
+    - id: 'flaith%1:26:01::'
+      synset: 89609450-n
 flesc:
   n:
     form:
@@ -178,6 +197,8 @@ fodaim:
     sense:
     - id: 'fodaim%2:39:00::'
       synset: 84842723-v
+    - id: 'fodaim%2:39:01::'
+      synset: 87225129-v
 foditiu:
   n:
     form:
@@ -317,12 +338,8 @@ follus:
     sense:
     - id: 'follus%3:00:00::'
       synset: 83570020-a
-  s:
-    form:
-    - foluss
-    sense:
-    - id: follus%5:00:01:???:00
-      synset: 83310555-s
+    - id: 'follus%3:00:01::'
+      synset: 83310555-a
 foraithmet:
   n:
     form:
@@ -338,6 +355,11 @@ forbae:
     sense:
     - id: 'forbae%1:04:00::'
       synset: 84294454-n
+forband:
+  n:
+    sense:
+    - id: 'forband%1:09:00::'
+      synset: 82304727-n
 forbart:
   n:
     form:
@@ -377,6 +399,8 @@ forcenn:
     sense:
     - id: 'forcenn%1:09:00::'
       synset: 83136937-n
+    - id: 'forcenn%1:28:01::'
+      synset: 86010845-n
 forcetal:
   n:
     form:
@@ -431,6 +455,11 @@ fordingair:
     sense:
     - id: 'fordingair%2:32:00::'
       synset: 80902494-v
+forgell:
+  n:
+    sense:
+    - id: 'forgell%1:10:00::'
+      synset: 81290684-n
 forgnúis:
   n:
     form:

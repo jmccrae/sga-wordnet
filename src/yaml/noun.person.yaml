@@ -3,7 +3,6 @@
   - killer, slayer — someone who causes the death of a person or animal
   hypernym:
   - 85523759-n
-  - 89251292-n
   ili: i90845
   members:
   - oircnid
@@ -35,7 +34,6 @@
   - slave — a person who is owned by someone
   hypernym:
   - 85523759-n
-  - 89251292-n
   ili: i93053
   members:
   - mug
@@ -93,7 +91,6 @@
     place
   hypernym:
   - 85523759-n
-  - 89251292-n
   ili: i87216
   members:
   - aitrebthaid
@@ -102,9 +99,7 @@
   definition:
   - sister, sis — a female person who has the same parents as another person
   hypernym:
-  - 85523759-n
   - 86919753-n
-  - 89251292-n
   - 86537094-n
   ili: i93018
   members:
@@ -128,6 +123,16 @@
   members:
   - rechtaire
   partOfSpeech: n
+84255855-n:
+  definition:
+  - wife, married woman — a married woman; a man's partner in marriage
+  hypernym:
+  - 86537094-n
+  - 86919753-n
+  ili: i94123
+  members:
+  - ben
+  partOfSpeech: n
 84340213-n:
   definition:
   - female parent, mother — a woman who has given birth to a child (also used as a
@@ -143,7 +148,6 @@
   - lover — a person who loves someone or is loved by someone
   hypernym:
   - 85523759-n
-  - 89251292-n
   ili: i87222
   members:
   - sercaid
@@ -164,7 +168,6 @@
     some part of the world or some aspect of life or who is the personification of
     a force
   hypernym:
-  - 84303570-n
   - 82055471-n
   ili: i86570
   members:
@@ -176,6 +179,17 @@
   hypernym:
   - 89251292-n
   ili: i91182
+  members:
+  - fer
+  partOfSpeech: n
+85455961-n:
+  definition:
+  - husband, hubby, married man — a married man; a woman's partner in marriage
+  hypernym:
+  - 85190976-n
+  - 85523759-n
+  - 86919753-n
+  ili: i90626
   members:
   - fer
   partOfSpeech: n
@@ -202,7 +216,6 @@
   definition:
   - doer, actor, worker — a person who acts and gets things done
   hypernym:
-  - 81975763-n
   - 89251292-n
   ili: i88069
   members:
@@ -215,10 +228,19 @@
     of paying a debt
   hypernym:
   - 85523759-n
-  - 89251292-n
   ili: i89429
   members:
   - féchem
+  partOfSpeech: n
+85693412-n:
+  definition:
+  - Apostle, Apostelic Father — any important early teacher of Christianity or a Christian
+    missionary to a people
+  hypernym:
+  - 85523759-n
+  ili: i88249
+  members:
+  - apstal
   partOfSpeech: n
 85876304-n:
   definition:
@@ -255,7 +277,6 @@
   - woman, adult female — an adult female person (as opposed to a man)
   hypernym:
   - 85523759-n
-  - 89251292-n
   ili: i94168
   members:
   - ben
@@ -314,7 +335,6 @@
   - friend — a person you know well and regard with affection and trust
   hypernym:
   - 85523759-n
-  - 89251292-n
   ili: i90098
   members:
   - carae
@@ -336,6 +356,16 @@
   ili: i93253
   members:
   - camm derc
+  partOfSpeech: n
+87667033-n:
+  definition:
+  - Apostle — (New Testament) one of the original 12 disciples chosen by Christ to
+    preach his gospel
+  hypernym:
+  - 85523759-n
+  ili: i88248
+  members:
+  - apstal
   partOfSpeech: n
 87794459-n:
   definition:
@@ -380,11 +410,20 @@
   definition:
   - poet — a writer of poems (the term is usually reserved for writers of good poetry)
   hypernym:
-  - 85523759-n
   - 86750599-n
   ili: i92096
   members:
   - fili
+  partOfSpeech: n
+89445900-n:
+  definition:
+  - spirit, disembodied spirit — any incorporeal supernatural being that can become
+    visible (or audible) to human beings
+  hypernym:
+  - 82055471-n
+  ili: i86825
+  members:
+  - spirut
   partOfSpeech: n
 89749138-n:
   definition:

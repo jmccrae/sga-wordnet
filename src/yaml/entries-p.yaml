@@ -80,6 +80,11 @@ prímrann insce:
     sense:
     - id: 'prímrann_insce%1:10:00::'
       synset: 83653665-n
+pén:
+  n:
+    sense:
+    - id: 'pén%1:07:00::'
+      synset: 87677982-n
 póc:
   n:
     form:

@@ -27,6 +27,15 @@
   - tóib
   - bruig
   partOfSpeech: n
+81791004-n:
+  definition:
+  - kingdom, realm — the domain ruled by a king or queen
+  hypernym:
+  - 81779714-n
+  ili: i81956
+  members:
+  - flaith
+  partOfSpeech: n
 82089450-n:
   definition:
   - position, place — the particular portion of space occupied by something
@@ -75,6 +84,15 @@
   members:
   - crích
   partOfSpeech: n
+83460528-n:
+  definition:
+  - end, terminal — either extremity of something that has length
+  hypernym:
+  - 89502279-n
+  ili: i82000
+  members:
+  - cenn
+  partOfSpeech: n
 84095545-n:
   definition:
   - spot, place, topographic point — a point located with respect to surface features
@@ -94,4 +112,13 @@
   ili: i81847
   members:
   - cathair
+  partOfSpeech: n
+89695569-n:
+  definition:
+  - Earth, earth — the abode of mortals (as contrasted with Heaven or Hell)
+  hypernym:
+  - 89502279-n
+  ili: i81981
+  members:
+  - talam
   partOfSpeech: n

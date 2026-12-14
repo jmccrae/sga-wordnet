@@ -40,6 +40,13 @@ tairngire:
     sense:
     - id: 'tairngire%1:10:00::'
       synset: 89899974-n
+talam:
+  n:
+    sense:
+    - id: 'talam%1:15:00::'
+      synset: 89695569-n
+    - id: 'talam%1:27:01::'
+      synset: 83854833-n
 tech:
   n:
     form:
@@ -93,15 +100,20 @@ tegdais:
     - id: 'tegdais%1:06:00::'
       synset: 84531795-n
 teirt:
-  s:
+  a:
     sense:
-    - id: teirt%5:00:00:???:00
-      synset: 81827676-s
+    - id: 'teirt%3:00:00::'
+      synset: 81827676-a
 teist:
   n:
     sense:
     - id: 'teist%1:10:00::'
       synset: 87516741-n
+terchomrac:
+  n:
+    sense:
+    - id: 'terchomrac%1:14:00::'
+      synset: 82161412-n
 testimin:
   n:
     form:
@@ -273,10 +285,10 @@ tuistiu:
     - id: 'tuistiu%1:18:00::'
       synset: 80752096-n
 tánaise:
-  s:
+  a:
     sense:
-    - id: tánaise%5:00:00:???:00
-      synset: 82293685-s
+    - id: 'tánaise%3:00:00::'
+      synset: 82293685-a
 téit:
   v:
     form:

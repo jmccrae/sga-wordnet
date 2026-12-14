@@ -14,12 +14,26 @@
   members:
   - nammá
   partOfSpeech: r
+81743463-r:
+  definition:
+  - henceforth, henceforward — from this time forth; from now on
+  ili: i18326
+  members:
+  - innonn
+  partOfSpeech: r
 81858070-r:
   definition:
   - externally — on or from the outside
   ili: i19860
   members:
   - sechtardae
+  partOfSpeech: r
+82722288-r:
+  definition:
+  - forth, forward, onward — forward in time or order or degree
+  ili: i18792
+  members:
+  - innonn
   partOfSpeech: r
 82753164-r:
   definition:
@@ -76,6 +90,13 @@
   members:
   - amal
   - amein
+  partOfSpeech: r
+85444984-r:
+  definition:
+  - here — in or at this place; where the speaker or writer is
+  ili: i18823
+  members:
+  - sund
   partOfSpeech: r
 85720380-r:
   definition:

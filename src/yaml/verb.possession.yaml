@@ -26,6 +26,15 @@
   members:
   - aricc
   partOfSpeech: v
+82164542-v:
+  definition:
+  - entrust, leave — put into the care or protection of someone
+  hypernym:
+  - 82807350-v
+  ili: i33530
+  members:
+  - adnoí
+  partOfSpeech: v
 82191862-v:
   definition:
   - receive, have — get something; come into possession of
@@ -43,6 +52,7 @@
   ili: i33049
   members:
   - dobeir
+  - doindnaig
   partOfSpeech: v
 85146580-v:
   definition:

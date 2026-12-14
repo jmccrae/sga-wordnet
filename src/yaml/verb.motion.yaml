@@ -15,6 +15,7 @@
   ili: i32134
   members:
   - beirid
+  - dobeir
   partOfSpeech: v
 86002802-v:
   definition:
@@ -35,6 +36,15 @@
   members:
   - sechithir
   partOfSpeech: v
+87766028-v:
+  definition:
+  - elude, evade, bilk — escape, either physically or mentally
+  hypernym:
+  - 89147749-v
+  ili: i32119
+  members:
+  - asluí
+  partOfSpeech: v
 88815744-v:
   definition:
   - send, direct — cause to go somewhere
@@ -43,4 +53,14 @@
   ili: i31486
   members:
   - foídid
+  partOfSpeech: v
+89962649-v:
+  definition:
+  - stay, stick, stick around, stay put, remain, persist — be in a certain place and
+    not leave
+  hypernym:
+  - 87847657-v
+  ili: i30988
+  members:
+  - anaid
   partOfSpeech: v
