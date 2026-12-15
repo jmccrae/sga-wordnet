@@ -1,6 +1,7 @@
 *
 !settings.toml
 !downloads.toml
+!downloads
 !branding
 !src/yaml
 !data/OI_Combined.teanga.yaml
