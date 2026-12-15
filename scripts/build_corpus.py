@@ -4,7 +4,7 @@
 # ///
 """Build the Teanga corpus that EWE uses for its concordance view.
 
-Converts data/OI_Combined.conllu (the Old Irish UD treebank, the same
+Converts data/All_Tokenised_OI.conllu (the Old Irish UD treebank, the same
 corpus WISTERIA induced the wordnet from) to Teanga YAML and adds an
 `sga_key` layer tagging each token with the synset it attests, as sparse
 `[token index, "sga-<synset id>"]` pairs (EWE's `{id_prefix}_key` layer).
@@ -14,7 +14,7 @@ synsets when either
 
 1. *aligned*: WISTERIA aligned the token to an English word that it
    disambiguated to an OEWN synset with the same ILI as the entry's synset
-   (data/OI_Combined.wisteria.yaml, `alignment` and `oewn_senses`);
+   (data/All_Tokenised_OI.wisteria.yaml, `alignment` and `oewn_senses`);
 2. *translated*: the token is aligned to an English word whose lemma is a
    member of exactly one of the entry's synsets' OEWN counterparts; or
 3. *monosemous*: the entry has a single synset whose part of speech agrees
@@ -47,9 +47,9 @@ from teanga.utils import TokenizationMismatch, find_spans
 import yaml
 
 ROOT = Path(__file__).resolve().parent.parent
-DEFAULT_CONLLU = ROOT / "data/OI_Combined.conllu"
-DEFAULT_WISTERIA = ROOT / "data/OI_Combined.wisteria.yaml"
-DEFAULT_OUTPUT = ROOT / "data/OI_Combined.teanga.yaml"
+DEFAULT_CONLLU = ROOT / "data/All_Tokenised_OI.conllu"
+DEFAULT_WISTERIA = ROOT / "data/All_Tokenised_OI.wisteria.yaml"
+DEFAULT_OUTPUT = ROOT / "data/All_Tokenised_OI.teanga.yaml"
 DEFAULT_WN_DB = Path.home() / ".wn_data/wn.db"
 YAML_DIR = ROOT / "src/yaml"
 ID_PREFIX = "sga"

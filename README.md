@@ -30,14 +30,14 @@ pipeline.
 | Path | Description |
 |---|---|
 | `src/yaml/` | The wordnet, in the YAML layout of the [English WordNet source](https://github.com/globalwordnet/english-wordnet/tree/main/src/yaml): `entries-*.yaml`, one file per lexicographer file (`noun.*`, `verb.*`, `adj.*`, `adv.*`) and `frames.yaml`. |
-| `data/OI_Combined.conllu` | The full source corpus, in CoNLL-U with English translations. |
-| `data/OI_Combined.wisteria.yaml` | WISTERIA's annotation of that corpus: word alignments to the English translation and the OEWN senses of the English words. |
-| `data/OI_Combined.teanga.yaml` | The corpus as [Teanga](https://github.com/teangaNLP/teanga) YAML, with tokens tagged by wordnet synset (`sga_key` layer), for EWE's concordance view. Built by `scripts/build_corpus.py`. |
+| `data/All_Tokenised_OI.conllu` | The full source corpus, in CoNLL-U with English translations. |
+| `data/All_Tokenised_OI.wisteria.yaml` | WISTERIA's annotation of that corpus: word alignments to the English translation and the OEWN senses of the English words. |
+| `data/All_Tokenised_OI.teanga.yaml` | The corpus as [Teanga](https://github.com/teangaNLP/teanga) YAML, with tokens tagged by wordnet synset (`sga_key` layer), for EWE's concordance view. Built by `scripts/build_corpus.py`. |
 | `data/sga_incomplete.conllu` | The first, smaller release of the corpus that the first batch of candidates came from. |
 | `data/sga_incomplete.{align,en-ga}` | Word alignments (fast_align) and the Old Irish–English bitext they were computed from. |
 | `data/sga_incomplete.senses`, `data/sga_incomplete.results_AD.xlsx` | Word sense disambiguation candidates for the English side, with the annotator's verdicts. |
 | `data/sense_corrections.csv`, `data/pos_corrections.csv` | Manual corrections to the disambiguated senses and parts of speech. |
-| `data/OI_Combined.review.csv`, `data/OI_Combined.corrections.csv` | A second batch of reviewed candidates and how the reviewer's notes were acted on. |
+| `data/OI_Combined.review.csv`, `data/OI_Combined.corrections.csv` | A second batch of reviewed candidates, from an earlier release of the corpus (`OI_Combined.conllu`, since superseded by `All_Tokenised_OI.conllu`), and how the reviewer's notes were acted on. |
 | `data/All_Tokenised_OI.review.csv` | Candidates for review from the extended corpus (`All_Tokenised_OI.conllu`, ~410 more Würzburg glosses): only those that the new sentences make possible and that are not already in the wordnet. |
 | `data/All_Tokenised_OI.corrections.csv` | How the reviewer's notes on `All_Tokenised_OI.review.csv` were acted on (same columns as `OI_Combined.corrections.csv`). |
 | `data/priority_concepts.csv` | English synsets ranked by how useful they are to translate next. |
@@ -46,7 +46,7 @@ pipeline.
 
 ## Corpus
 
-`data/OI_Combined.teanga.yaml` is generated, so rebuild it after changing
+`data/All_Tokenised_OI.teanga.yaml` is generated, so rebuild it after changing
 the wordnet's entries:
 
 ```sh
